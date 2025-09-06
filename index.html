@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>To‑Do Pro</title>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="logo"></span>
+      <h1>To‑Do-List</h1>
+    </div>
+
+    <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
+      <span class="icon">⏾</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="composer card">
+      <div class="field-row">
+        <input type="text" id="inputBox" placeholder="Add a new task…" aria-label="Task description" />
+        <input type="date" id="dueDate" aria-label="Due date" />
+        <button id="addBtn" class="primary-btn">Add</button>
+      </div>
+      <div class="helper-row">
+        <small>Tip: press <kbd>Enter</kbd> to add. Drag tasks to reorder.</small>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="filter-group card">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="active">Active</button>
+        <button class="chip" data-filter="completed">Completed</button>
+        <button class="chip" data-filter="overdue">Overdue</button>
+      </div>
+      <div class="actions card">
+        <p id="clearCompleted" class="ghost-btn">Want To Clear?</p>
+        <button id="clearAll" class="danger-btn">Clear All</button>
+      </div>
+    </section>
+
+    <section class="list card">
+      <ul id="todoList" class="todoList" aria-live="polite"></ul>
+      <div id="emptyState" class="empty hidden">No tasks yet <br /><small>Add your first one above.</small></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Local, private, and stored in your browser.</small>
+    <p>~M.Sri Nidhi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
